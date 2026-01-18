@@ -40,7 +40,6 @@
       w var(--cycle) linear 
       calc(@index() * var(--delay)) infinite; 
   }
-  
   --f: calc(@sin(@index() / 4) * @PI()); 
   @keyframes w {
     0 { transform: translateY(calc(var(--da) * var(--f))) } 
