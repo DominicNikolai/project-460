@@ -9,5 +9,5 @@ html {
 css-doodle {
   margin: auto;
   cursor: pointer;
-  -webkit-tap-highlight-color: transparent
+  -webkit-tap-highlight-color: transparent;
 }
